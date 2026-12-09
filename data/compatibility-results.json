@@ -2105,8 +2105,14 @@
                 "minecraft_version": "26.4",
                 "loader": "fabric",
                 "mode": "deps",
-                "dependencies": {},
-                "status": "error",
+                "dependencies": {
+                  "modmenu": {
+                    "version": "22.0.0-rc.1",
+                    "id": "hlDwy5VJ",
+                    "sha512": "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763"
+                  }
+                },
+                "status": "unavailable",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
                 "runtime": {
@@ -2114,8 +2120,8 @@
                   "fabric_api_version": "0.169.2+26.4",
                   "fabric_loader_version": "0.20.1"
                 },
-                "reason": "request failed for https://mpthlee.github.io/minecraft-version-json/26.4/version.json: HTTP Error 404: Not Found",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48129034257"
+                "reason": "No compatible eXts2L7r release",
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48289781253"
               }
             },
             "forge": {
@@ -2143,15 +2149,15 @@
                 "loader": "neoforge",
                 "mode": "core",
                 "dependencies": {},
-                "status": "error",
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4",
                   "neoforge_version": "26.4.0.0-beta"
                 },
-                "reason": "request failed for https://mpthlee.github.io/minecraft-version-json/26.4/version.json: HTTP Error 404: Not Found",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48129034257"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48289781253",
+                "observed_seconds": 150.8
               },
               "deps": {
                 "publication": "1.6.0",
@@ -2160,16 +2166,23 @@
                 "minecraft_version": "26.4",
                 "loader": "neoforge",
                 "mode": "deps",
-                "dependencies": {},
-                "status": "error",
+                "dependencies": {
+                  "yacl": {
+                    "version": "3.9.12+26.4-neoforge",
+                    "id": "RtfTksv4",
+                    "sha512": "4db48ac649db718f94dec990c16035a0f3a1dcbddf485e3d6f9baaa7fcaea9610d879f8b47fb1f4a8af90999475eaa2786ec4359dce7e0ad6c4c66134f0e7b8c"
+                  }
+                },
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4",
                   "neoforge_version": "26.4.0.0-beta"
                 },
-                "reason": "request failed for https://mpthlee.github.io/minecraft-version-json/26.4/version.json: HTTP Error 404: Not Found",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48129034257"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48289781253",
+                "observed_seconds": 151.0,
+                "config_interaction": "passed"
               }
             }
           }
