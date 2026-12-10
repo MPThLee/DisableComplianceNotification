@@ -2133,11 +2133,15 @@
                 "loader": "forge",
                 "mode": "core",
                 "dependencies": {},
-                "status": "unavailable",
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
-                "reason": "No forge loader for this Minecraft version",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48129034257"
+                "runtime": {
+                  "minecraft_version": "26.4",
+                  "forge_version": "67.0.0"
+                },
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48460782297",
+                "observed_seconds": 150.7
               }
             },
             "neoforge": {
