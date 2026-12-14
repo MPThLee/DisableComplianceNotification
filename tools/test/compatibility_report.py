@@ -81,6 +81,8 @@ def record(preparation, gate, outcome, run_url, log=""):
         started = re.search(r"> Task :runClient(?:\s|$)", log) is not None
         result["status"] = "failed" if outcome == "failure" and started else "error"
         result["reason"] = "Runtime check failed" if result["status"] == "failed" else "Runtime setup incomplete"
+        if not started and result["loader"] == "fabric" and "Failed to setup Minecraft" in log:
+            result["reason"] = "Fabric Loom could not set up Minecraft"
         if re.search(r"\bbuild/resources/main is not a valid mod file", log):
             result.update(status="error", reason="Test harness resources were rejected")
         if "Failed to create backend OpenGL" in log and "Failed to create backend Vulkan" in log:
@@ -122,10 +124,11 @@ def merge(state, results, publication):
         })
         tests = target["loaders"].setdefault(loader, {})
         old = tests.get(mode)
-        if old and old.get("status") == "passed" and old.get("artifact_sha256") == result["artifact_sha256"]:
-            continue  # Keep the original passing evidence, including dependency versions.
-        if old and result["status"] == "error":
-            continue  # Preserve known evidence on a transient infrastructure error.
+        if old and old.get("artifact_sha256") == result["artifact_sha256"]:
+            if old.get("status") == "passed":
+                continue  # Keep the original passing evidence, including dependency versions.
+            if old.get("status") == "failed" and result["status"] == "error":
+                continue  # A setup error cannot supersede an observed runtime failure.
         def meaningful(value):
             return {key: item for key, item in value.items() if key not in ("run_url", "observed_seconds", "checked_at")}
         if old is None or meaningful(old) != meaningful(result) or (not old.get("run_url") and result.get("run_url")):
