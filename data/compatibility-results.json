@@ -1920,7 +1920,7 @@
                 "loader": "fabric",
                 "mode": "core",
                 "dependencies": {},
-                "status": "error",
+                "status": "passed",
                 "channel": "preview",
                 "released_at": "2026-12-01T13:01:32+00:00",
                 "runtime": {
@@ -1928,8 +1928,8 @@
                   "fabric_api_version": "0.168.1+26.4",
                   "fabric_loader_version": "0.20.1"
                 },
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/46794596961",
-                "reason": "Runtime setup incomplete"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
+                "observed_seconds": 152.7
               }
             },
             "forge": {
@@ -1979,11 +1979,16 @@
                 "loader": "fabric",
                 "mode": "core",
                 "dependencies": {},
-                "status": "unavailable",
+                "status": "error",
                 "channel": "preview",
                 "released_at": "2026-12-03T12:29:10+00:00",
-                "reason": "No compatible fabric-api release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/47292983214"
+                "runtime": {
+                  "minecraft_version": "26.4-rc-1",
+                  "fabric_api_version": "0.169.1+26.4",
+                  "fabric_loader_version": "0.20.1"
+                },
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
+                "reason": "Runtime setup incomplete"
               }
             },
             "forge": {
@@ -2087,16 +2092,16 @@
                 "loader": "fabric",
                 "mode": "core",
                 "dependencies": {},
-                "status": "error",
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4",
-                  "fabric_api_version": "0.169.2+26.4",
+                  "fabric_api_version": "0.169.4+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
-                "reason": "request failed for https://mpthlee.github.io/minecraft-version-json/26.4/version.json: HTTP Error 404: Not Found",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48129034257"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
+                "observed_seconds": 151.1
               },
               "deps": {
                 "publication": "1.6.0",
@@ -2110,18 +2115,29 @@
                     "version": "22.0.0-rc.1",
                     "id": "hlDwy5VJ",
                     "sha512": "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763"
+                  },
+                  "Text Placeholder API": {
+                    "version": "3.3.0+26.4",
+                    "id": "JQNA7QrS",
+                    "sha512": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400"
+                  },
+                  "yacl": {
+                    "version": "3.9.12+26.4-fabric",
+                    "id": "f3Fh91cl",
+                    "sha512": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675"
                   }
                 },
-                "status": "unavailable",
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-08T09:55:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4",
-                  "fabric_api_version": "0.169.2+26.4",
+                  "fabric_api_version": "0.169.4+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
-                "reason": "No compatible eXts2L7r release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48289781253"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
+                "observed_seconds": 150.6,
+                "config_interaction": "passed"
               }
             },
             "forge": {
@@ -2204,16 +2220,16 @@
                 "loader": "fabric",
                 "mode": "core",
                 "dependencies": {},
-                "status": "error",
+                "status": "passed",
                 "channel": "preview",
                 "released_at": "2026-12-10T10:08:56+00:00",
                 "runtime": {
                   "minecraft_version": "26.4.1-rc-1",
-                  "fabric_api_version": "0.169.3+26.4.1",
+                  "fabric_api_version": "0.169.4+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48664320615",
-                "reason": "Runtime setup incomplete"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
+                "observed_seconds": 150.7
               }
             },
             "forge": {
@@ -2246,6 +2262,60 @@
                 "released_at": "2026-12-10T10:08:56+00:00",
                 "reason": "No neoforge loader for this Minecraft version",
                 "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/48664320615"
+              }
+            }
+          }
+        },
+        "26.4.1-rc-2": {
+          "channel": "preview",
+          "released_at": "2026-12-14T14:09:59+00:00",
+          "loaders": {
+            "fabric": {
+              "core": {
+                "publication": "1.6.0",
+                "build_minecraft_version": "26.2",
+                "artifact_sha256": "6af75d89c831c3fdd12927bcc592271845c2f1dc8e84daf13770866a3a1d1959",
+                "minecraft_version": "26.4.1-rc-2",
+                "loader": "fabric",
+                "mode": "core",
+                "dependencies": {},
+                "status": "unavailable",
+                "channel": "preview",
+                "released_at": "2026-12-14T14:09:59+00:00",
+                "reason": "No compatible fabric-api release",
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159"
+              }
+            },
+            "forge": {
+              "core": {
+                "publication": "1.6.0",
+                "build_minecraft_version": "26.2",
+                "artifact_sha256": "f81737ce8cf5581f872ca2c265bbccba55fdbfe2503662b1a98b022964904064",
+                "minecraft_version": "26.4.1-rc-2",
+                "loader": "forge",
+                "mode": "core",
+                "dependencies": {},
+                "status": "unavailable",
+                "channel": "preview",
+                "released_at": "2026-12-14T14:09:59+00:00",
+                "reason": "No forge loader for this Minecraft version",
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159"
+              }
+            },
+            "neoforge": {
+              "core": {
+                "publication": "1.6.0",
+                "build_minecraft_version": "26.2",
+                "artifact_sha256": "d81e67efa7cac1858b1451660cd10513990a4c078d6cf0ba3fc8f6f020483501",
+                "minecraft_version": "26.4.1-rc-2",
+                "loader": "neoforge",
+                "mode": "core",
+                "dependencies": {},
+                "status": "unavailable",
+                "channel": "preview",
+                "released_at": "2026-12-14T14:09:59+00:00",
+                "reason": "No neoforge loader for this Minecraft version",
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159"
               }
             }
           }
