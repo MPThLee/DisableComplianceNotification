@@ -1979,7 +1979,7 @@
                 "loader": "fabric",
                 "mode": "core",
                 "dependencies": {},
-                "status": "error",
+                "status": "passed",
                 "channel": "preview",
                 "released_at": "2026-12-03T12:29:10+00:00",
                 "runtime": {
@@ -1987,8 +1987,8 @@
                   "fabric_api_version": "0.169.1+26.4",
                   "fabric_loader_version": "0.20.1"
                 },
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49303319159",
-                "reason": "Runtime setup incomplete"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/49556188773",
+                "observed_seconds": 151.5
               }
             },
             "forge": {
