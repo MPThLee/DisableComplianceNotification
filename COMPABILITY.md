@@ -2,7 +2,7 @@
 
 Automated checks of unchanged published jars. Mod **1.6.0+** only.
 
-Last updated: 2026-12-15 13:59:15 UTC
+Last updated: 2026-12-16 08:32:23 UTC
 
 | Mark | Meaning |
 | :---: | --- |
@@ -47,6 +47,7 @@ Core only. Optional config is not tested.
 
 | Minecraft | Fabric | NeoForge | Forge |
 | --- | :---: | :---: | :---: |
+| 26.4.1-rc-3 | — | — | — |
 | 26.4.1-rc-2 | — | — | — |
 | 26.4.1-rc-1 | ✅ | — | — |
 | 26.4-rc-2 | — | — | — |
@@ -86,6 +87,9 @@ Core only. Optional config is not tested.
 
 | Minecraft | Loader | Core | Optional | Versions |
 | --- | --- | :---: | :---: | --- |
+| 26.4.1-rc-3 | Fabric | Unavailable | — | — |
+| 26.4.1-rc-3 | NeoForge | Unavailable | — | — |
+| 26.4.1-rc-3 | Forge | Unavailable | — | — |
 | 26.4.1-rc-2 | Fabric | Unavailable | — | — |
 | 26.4.1-rc-2 | NeoForge | Unavailable | — | — |
 | 26.4.1-rc-2 | Forge | Unavailable | — | — |
