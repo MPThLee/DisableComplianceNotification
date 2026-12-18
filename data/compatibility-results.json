@@ -2479,6 +2479,11 @@
                     "version": "22.0.0-rc.2",
                     "id": "zztVUZrE",
                     "sha512": "1097f93b720cffbb6cf6bb7b87d3f4f9340ca4646d8c81ad824201864c40b9990b16e2b95148e54d976e33478431316a7d4e466ae1226632a616894caa6ac992"
+                  },
+                  "Text Placeholder API": {
+                    "version": "3.3.0+26.4",
+                    "id": "JQNA7QrS",
+                    "sha512": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400"
                   }
                 },
                 "status": "unavailable",
@@ -2489,8 +2494,8 @@
                   "fabric_api_version": "0.170.0+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
-                "reason": "No compatible eXts2L7r release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50297445024"
+                "reason": "No compatible yacl release",
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50396767240"
               }
             },
             "forge": {
@@ -2545,10 +2550,10 @@
                 "released_at": "2026-12-17T14:36:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4.1",
-                  "neoforge_version": "26.4.1.0-beta"
+                  "neoforge_version": "26.4.1.3-beta"
                 },
                 "reason": "No compatible yacl release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50231271456"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50396767240"
               }
             }
           }
