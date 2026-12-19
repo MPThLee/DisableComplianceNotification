@@ -2,7 +2,7 @@
 
 Automated checks of unchanged published jars. Mod **1.6.0+** only.
 
-Last updated: 2026-12-18 12:42:21 UTC
+Last updated: 2026-12-19 12:01:32 UTC
 
 | Mark | Meaning |
 | :---: | --- |
@@ -29,7 +29,7 @@ Built for Minecraft **26.2+**.
 
 | Minecraft | Loader | Core | Optional | Versions |
 | --- | --- | :---: | :---: | --- |
-| 26.4.1 | Fabric | Pass | Unavailable | Loader 0.20.1; Mod Menu 22.0.0-rc.2 |
+| 26.4.1 | Fabric | Pass | Unavailable | Loader 0.20.1; Mod Menu 22.0.0-rc.3 |
 | 26.4.1 | NeoForge | Pass | Unavailable | Loader 26.4.1.0-beta |
 | 26.4.1 | Forge | Pass | — | Loader 68.0.0 |
 | 26.4 | Fabric | Pass | Pass | Loader 0.20.1; YACL 3.9.12+26.4-fabric; Mod Menu 22.0.0-rc.1 |
