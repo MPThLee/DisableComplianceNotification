@@ -2550,10 +2550,10 @@
                 "released_at": "2026-12-17T14:36:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4.1",
-                  "neoforge_version": "26.4.1.3-beta"
+                  "neoforge_version": "26.4.1.4-beta"
                 },
                 "reason": "No compatible yacl release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50396767240"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50682974999"
               }
             }
           }
