@@ -2491,11 +2491,11 @@
                 "released_at": "2026-12-17T14:36:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4.1",
-                  "fabric_api_version": "0.170.0+26.4.1",
+                  "fabric_api_version": "0.170.1+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
                 "reason": "No compatible yacl release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50484755768"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/51193269134"
               }
             },
             "forge": {
