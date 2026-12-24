@@ -2484,9 +2484,14 @@
                     "version": "3.3.0+26.4",
                     "id": "JQNA7QrS",
                     "sha512": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400"
+                  },
+                  "yacl": {
+                    "version": "3.9.12+26.4-fabric",
+                    "id": "f3Fh91cl",
+                    "sha512": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675"
                   }
                 },
-                "status": "unavailable",
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-17T14:36:40+00:00",
                 "runtime": {
@@ -2494,8 +2499,9 @@
                   "fabric_api_version": "0.170.1+26.4.1",
                   "fabric_loader_version": "0.20.1"
                 },
-                "reason": "No compatible yacl release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/51193269134"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/51681441319",
+                "observed_seconds": 150.9,
+                "config_interaction": "passed"
               }
             },
             "forge": {
@@ -2544,16 +2550,23 @@
                 "minecraft_version": "26.4.1",
                 "loader": "neoforge",
                 "mode": "deps",
-                "dependencies": {},
-                "status": "unavailable",
+                "dependencies": {
+                  "yacl": {
+                    "version": "3.9.12+26.4-neoforge",
+                    "id": "RtfTksv4",
+                    "sha512": "4db48ac649db718f94dec990c16035a0f3a1dcbddf485e3d6f9baaa7fcaea9610d879f8b47fb1f4a8af90999475eaa2786ec4359dce7e0ad6c4c66134f0e7b8c"
+                  }
+                },
+                "status": "passed",
                 "channel": "stable",
                 "released_at": "2026-12-17T14:36:40+00:00",
                 "runtime": {
                   "minecraft_version": "26.4.1",
                   "neoforge_version": "26.4.1.5-beta"
                 },
-                "reason": "No compatible yacl release",
-                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/50935968673"
+                "run_url": "https://github.com/MPThLee/DisableComplianceNotification/actions/runs/51681441319",
+                "observed_seconds": 150.7,
+                "config_interaction": "passed"
               }
             }
           }
